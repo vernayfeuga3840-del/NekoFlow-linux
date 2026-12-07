@@ -6,7 +6,7 @@ L'installation est tres simple :
 2. Copie-colle cette commande :
 
 ```bash
-tmp=$(mktemp -d) && cd "$tmp" && curl -fL "https://github.com/vernayfeuga3840-del/NekoFlow-linux/raw/refs/heads/main/NekoFlow-Linux.zip" -o nekoflow.zip && unzip -o nekoflow.zip && cd NekoFlow && chmod +x install.sh && ./install.sh
+tmp=$(mktemp -d) && cd "$tmp" && curl -fL "https://raw.githubusercontent.com/vernayfeuga3840-del/NekoFlow-linux/main/NekoFlow-Linux.zip" -o nekoflow.zip && unzip -o nekoflow.zip && cd NekoFlow && chmod +x install.sh && ./install.sh
 ```
 
 3. Attends la fin de l'installation.
